@@ -6,7 +6,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/pyobjtojson.svg)](https://pypi.org/project/pyobjtojson/)
 [![Python versions](https://img.shields.io/pypi/pyversions/pyobjtojson.svg)](https://pypi.org/project/pyobjtojson/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/pyobjtojson)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/pyobjtojson)
 
 A lightweight Python library that simplifies the process of serializing **any** Python object into a JSON-friendly structure without getting tripped up by circular references. With built-in support for dataclasses, Pydantic (v1 & v2), and standard Python collections, **pyobjtojson** helps you convert your objects into a cycle-free, JSON-ready format for logging, storage, or data transfer.
 
