@@ -3,11 +3,10 @@
 
 import base64
 import json
-import sys
 import pytest
 from datetime import datetime, date, time
 from decimal import Decimal
-from enum import Enum, IntEnum
+from enum import Enum, IntEnum, StrEnum
 from pathlib import Path
 from uuid import UUID
 
@@ -218,14 +217,8 @@ class TestEnum:
         assert type(result) is str
         assert not isinstance(result, Enum)
 
-    @pytest.mark.skipif(
-        sys.version_info < (3, 11),
-        reason="StrEnum was added in Python 3.11"
-    )
     def test_str_enum(self):
         """StrEnum must serialize to its plain underlying str value."""
-        from enum import StrEnum
-
         class Color(StrEnum):
             RED = "red"
 
