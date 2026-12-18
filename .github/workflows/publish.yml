@@ -15,7 +15,8 @@ jobs:
   # test and type check passes on the tagged commit.
   test:
     name: Run CI
-    uses: ./.github/workflows/ci.yml
+    # $/ is this same repository, at the same commit as this workflow.
+    uses: $/.github/workflows/ci.yml
 
   build:
     name: Build
@@ -26,6 +27,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       # No uv cache here: what goes to PyPI is built from scratch, never from
       # a cache that another run saved.
